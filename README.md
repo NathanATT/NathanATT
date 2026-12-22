@@ -1,13 +1,57 @@
-<h1 align="center">Hi, I'm Nathan</h1>
-<h3 align="center">A Data science graduate passionate about software development.</h3>
+# Nathan Tionardi
 
-- 🔭 I’m currently working on [Recipe logger](https://github.com/NathanATT/RecipeLogger)
+**Business analyst in Melbourne with a technical background.** I work out what people need behind what they ask for, then turn it into requirements that can be built.
 
-- 📫 How to reach me **nathantionardi@gmail.com**
+At Singkep Putra Perkasa, I worked with the heads of operations and finance to map their reporting process and write the user stories. Six feature requests turned out to be two real needs, which I met with simpler changes that shipped faster. My Computer Science (Data Science) degree from Monash University means I can also query the data, trace a wrong number to its source and build a working version.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+**Open to work** · [Portfolio](https://nathan-tionardi.onrender.com) · [Email](mailto:nathantionardi@gmail.com)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" alt="angularjs" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> </p>
+## Featured projects
+
+### [dq-sentinel](https://github.com/NathanATT/dq-sentinel) &nbsp;[![CI](https://github.com/NathanATT/dq-sentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/NathanATT/dq-sentinel/actions/workflows/ci.yml)
+
+A data quality monitor for a daily pipeline. When a dashboard number moves, it traces the lineage back to the likeliest cause and writes a short report a manager can act on.
+
+- Caught all 24 planted data incidents with no false failures, and blamed none of the 4 real business changes on the data
+- On a harder stress set, ranked the right cause first for 27 of 32 incidents that moved a metric
+
+`Python` `DuckDB` `SQL` `Pydantic`
+
+### [recon-engine](https://github.com/NathanATT/recon-engine) &nbsp;[![CI](https://github.com/NathanATT/recon-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/NathanATT/recon-engine/actions/workflows/ci.yml)
+
+Matches a store's sales ledger against its card processor's settlement file. Every exception carries a reason code, and anything uncertain goes to a person instead of being guessed.
+
+- Reconciled 10,398 records without auto-clearing a single planted issue or wrong match, and held that on a messier stress set
+
+`PostgreSQL` `SQL` `Python` `Docker`
+
+### [cv-evidence](https://github.com/NathanATT/cv-evidence) &nbsp;[![CI](https://github.com/NathanATT/cv-evidence/actions/workflows/ci.yml/badge.svg)](https://github.com/NathanATT/cv-evidence/actions/workflows/ci.yml)
+
+Turns CVs in English or Indonesian, including phone scans, into structured JSON. Every value links to the exact text it came from.
+
+- 97% accuracy on core identity fields for text PDFs and 73% for scans, using rules and local OCR with no paid API
+
+`TypeScript` `Node.js` `Hono` `Tesseract` `Zod`
+
+### [RecipeLogger](https://github.com/NathanATT/RecipeLogger) &nbsp;·&nbsp; [Live demo](https://recipelogger.vercel.app)
+
+Works out what a recipe really costs from ingredient purchases, then suggests a selling price. Built for a local bakery, where it cut recipe entry from 15 minutes to 30 seconds.
+
+`React` `TypeScript` `Node.js` `Express` `MongoDB`
+
+<sub>Results for the first three projects come from synthetic datasets. Each repo includes the full evaluation and its limitations.</sub>
+
+### Also built
+
+- **Application Status Tracker** ([case study in my portfolio](https://nathan-tionardi.onrender.com)): process maps, user stories and a trade-offs register behind an automation that cut manual logging by about 95%
+- **[MarkItDown for Mac](https://github.com/NathanATT/MarkItDownApp)**: a native SwiftUI app for Microsoft's MarkItDown file converter
+- **[Eggio](https://eggio-demo.onrender.com)**: a financial planning demo with projections and PDF export, running entirely in the browser
+
+## Skills
+
+| | |
+|:--|:--|
+| **Business analysis** | Requirements elicitation, process mapping, gap analysis, user stories and acceptance criteria, UAT |
+| **Data and reporting** | SQL, Excel (Power Query, pivots), Tableau, data quality, root cause analysis |
+| **Delivery** | Agile/Scrum, Jira, technical documentation |
+| **Technical** | Python, TypeScript, React, Node.js, PostgreSQL, MongoDB, REST APIs, Git |
